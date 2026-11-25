@@ -1,0 +1,24 @@
+{
+  "name": "camp-simba-bdoc-feeds",
+  "version": "1.4.0",
+  "description": "Camp Simba (Manda Bay, KE) base defense sensor feed service with MCP interface and operator console",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "simba-feeds": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "start:stdio": "node src/index.js --stdio",
+    "probe": "node tools/probe-client.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "leaflet": "^1.9.4",
+    "mgrs": "^2.2.0",
+    "zod": "^4.0.0"
+  }
+}
